@@ -15,4 +15,15 @@ Utilize other resources
 Computer workers on binary system as it is Eletronic device works on voltage
  8 binary bits = 1 byte
 
+IC/ Integrated Circuit, with 8 pins = 2^8 possibles CPU is built on
+language of CPU is binary language of machine is binary
+
+ALU knows commands, forming instructed forming co
+In main memory programme binary line CPU instruction knows what to do, Computers works on binary number system because it is an electronic device and initial signals are 0 and 1 i.e Low and High respectively.
+
+Tasks- there are some predefined structures of instruction that process or CPU and have to use those instructions for performing a task.
+We use computers for computational tasks.
+
+
+
 
