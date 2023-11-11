@@ -3,10 +3,10 @@
 Input- Keyboard, Mouse
 Output- Monitors, Speakers
 
-#CU - Control Unit
+### CU - Control Unit
 Utilize other resources
 
-#Hard Disk Contains
+### Hard Disk Contains
 1) Files programme files
 2) Data files
 3) Notepad
