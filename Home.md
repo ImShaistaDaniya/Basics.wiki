@@ -20,7 +20,8 @@ language of CPU is binary language of machine is binary
 
 In main memory programme binary line CPU instruction knows what to do, Computers works on binary number system because it is an electronic device and initial signals are 0 and 1 i.e Low and High respectively.
 
-### Tasks- There are some predefined structures of instruction that process or CPU and have to use those instructions for performing a task.
+### Tasks- 
+There are some predefined structures of instruction that process or CPU and have to use those instructions for performing a task.
 We use computers for computational tasks.
 
 ### Programme
@@ -33,7 +34,7 @@ Programme have 2 important things
 1) Data
 2) Instructions
 
-## Natural language ----------> Programming language ------------->Machine binary language
+## Natural language ------> Programming language ------> Machine binary language
 
 
 
